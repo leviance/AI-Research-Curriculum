@@ -573,6 +573,8 @@ Study the progression from RT-style action representations through Open X-Embodi
 **Project — `25-mini-vla`**  
 Build a small VLA policy in simulation that maps camera images, language instructions, and robot state to an action or action chunk. Implement one simple action head and one generative action head such as flow matching, then evaluate generalization to object positions, object identities, colors, instruction paraphrases, distractors, and unseen layouts. Finish with a 6–10 page research-style report containing reproducible code, configuration files, an ablation table, a failure taxonomy, and one narrow research question that can be defended experimentally.
 
+For an evaluation checklist, [BotsTest](https://botstest.com/) has a [VLA evaluation roadmap](https://botstest.com/roadmaps/research/vla-model-evaluation/) covering matched tasks, reset conditions, robustness slices, and failure reporting.
+
 ---
 
 # 13. Research phase
